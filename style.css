@@ -1,0 +1,7 @@
+body{
+    min-height: 4000px;
+}
+.jumbotron{
+    padding-top:8rem;
+    background-color: rgb(248, 226, 253);
+}
